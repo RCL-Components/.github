@@ -22,6 +22,14 @@ RCL Components has been remanufacturing aviation ground support equipment (GSE) 
 
 Our equipment works the ramp for major U.S. airlines, overnight logistics operators, and the U.S. military.
 
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=-bnVXhvDpzM">
+    <img src="https://img.youtube.com/vi/-bnVXhvDpzM/maxresdefault.jpg" alt="RCL: Better than New GSE" width="560">
+  </a>
+  <br>
+  <sub>▶ Watch: RCL — Better than New GSE®</sub>
+</p>
+
 ### What we build
 
 - **Lithium-ion cargo loaders**: RCL C-15Li™ and C-30Li™
@@ -32,7 +40,7 @@ Our equipment works the ramp for major U.S. airlines, overnight logistics operat
 ### Why remanufactured
 
 - Up to **50% less** than buying new
-- **2-year warranty** on remanufactured equipment, **4 years** on lithium-ion batteries
+- **2-year warranty** on remanufactured equipment
 - **Zero emissions** on the ramp with our lithium-ion platform
 - Less waste: reusing the core saves raw materials and energy
 
